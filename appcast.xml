@@ -1,0 +1,20 @@
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>Atlas</title>
+        <item>
+            <title>2.0.0</title>
+            <pubDate>Wed, 02 Dec 2026 21:38:07 +1100</pubDate>
+            <link>https://github.com/MilkshakeSR/AtlasSRPublic</link>
+            <sparkle:version>4</sparkle:version>
+            <sparkle:shortVersionString>2.0.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<!doctype html><html><head><meta charset="utf-8"><title>Atlas 2.0.0</title>
+<style>body{font:13px -apple-system,sans-serif;margin:16px;color:#222}h2{margin:0 0 4px}h3{margin:14px 0 4px;color:#6a45e0}
+li{margin:3px 0}@media (prefers-color-scheme:dark){body{color:#eee;background:#1e1e1e}h3{color:#a68bff}}</style></head>
+<body><h2>Atlas 2.0.0</h2><p>Atlas and Shade are now one app: type or talk in the same conversation.</p><p>Atlas and Shade are now one app: type or talk in the same conversation.</p><h3>Added</h3><ul><li>Voice: push-to-talk, toggle or &quot;Hey Atlas&quot;, with Apple&#x27;s on-device speech or WhisperKit. Spoken replies with ElevenLabs, OpenAI, Kokoro or Apple voices, talking over a reply to stop it, and follow-up listening in voice mode.</li><li>Replies start at the first pause, so spoken answers begin about a second after you stop talking (Settings › Voice).</li><li>The floating orb, a menu bar icon with privacy mode, and Quick Ask from anywhere.</li><li>Personas, including Shade, each with its own voice and style. Switch by saying &quot;switch to Shade&quot;.</li><li>Auto routing: quick and private requests answer on this Mac with a local model (Ollama), harder ones go to Claude, with a monthly spending limit.</li><li>Long-term memory you control: encrypted on this Mac, with &quot;memories used&quot; shown on each reply.</li><li>More than 40 tools in three tiers: read-only tools just run, tools that change something ask the first time, risky ones always ask. Every tool call is in the activity log.</li><li>Works with your other apps: start a Lectern focus timer, add a Wanderfund expense, feed your Pocket Pals, change the Driftscape wallpaper, start Resonance or show a stock in Tradewind, and read each app&#x27;s summary.</li><li>&quot;What&#x27;s on my screen?&quot; shows you a picture of the front window to approve before Atlas looks, and Atlas can read the text you&#x27;ve selected in any app.</li><li>File search by kind and date, and &quot;why is my Mac slow?&quot;.</li><li>Use your own voice (ElevenLabs), only with your consent.</li><li>Bigger text: View › Bigger Text (Cmd-+), or Settings › General.</li><li>Moving from Shade: your chats, keys, voices, phrases and settings come across in Settings › Migration, after a preview. Shade&#x27;s own data is never changed.</li><li>Updates install themselves (Sparkle), with release notes, from Settings › Updates.</li><li>A short tutorial (Help › Take the Tutorial).</li></ul><h3>Changed</h3><ul><li>New icon: Atlas&#x27;s globe with Shade&#x27;s violet glow.</li><li>Apple silicon Macs only.</li></ul><h3>Fixed</h3><ul><li>Local models answered slowly because thinking was left on; Atlas turns it off for quick replies.</li><li>Built-in personas could appear twice after an update.</li></ul></body></html>]]></description>
+            <enclosure url="https://github.com/MilkshakeSR/AtlasSRPublic/releases/download/v2.0.0/Atlas.dmg" length="6530217" type="application/octet-stream" sparkle:edSignature="DXZLX8d6o/n147hK8hnfz+c9pIUj6I9MNU7hz3L1Gm5bm4/bkjbL/92NJWoCJ0QJRR/BkoBYIbkg381b+68ACw=="/>
+        </item>
+    </channel>
+</rss>
