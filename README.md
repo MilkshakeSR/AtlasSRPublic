@@ -20,7 +20,11 @@ Atlas 2 brings Shade's voice assistant and Atlas's chat together in one app. If 
 - **Mac controls** when you ask: open apps, change settings, check why your Mac is slow. Anything that changes something asks first.
 - **Works with your apps:** Lectern, Tradewind, Wanderfund, Pocket Pals, Driftscape and Resonance.
 - **Memory** of what you tell it to remember, plus personas.
-- Markdown, code highlighting, attachments, follow-up suggestions, PDF export.
+- **Dictation** into the message box at the cursor (⌘⇧D), with spoken punctuation. Hold the mic for a voice message.
+- **Organised chats:** folders with colours and icons, select several chats at once, sort and filter, and **Recently Deleted** with Undo.
+- **⌘K command palette**, slash commands (`/`) and @-mentions for a file, an app, the clipboard or another chat.
+- **A hands-on tutorial** with a practice chat, plus a Feature Guide and a printable Cheat Sheet (Help menu).
+- Markdown, code highlighting, attachments, follow-up suggestions, drafts, and export as PDF, Markdown or text.
 - Ten languages, light and dark mode, VoiceOver and full keyboard support.
 
 ## Requirements
