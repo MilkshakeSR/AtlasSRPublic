@@ -18,7 +18,7 @@ Atlas 2 brings Shade's voice assistant and Atlas's chat together in one app. If 
 - **Smart routing.** Simple questions go to a local model through [Ollama](https://ollama.com); harder ones go to Claude or Ollama Cloud, or choose **This Mac only (free)** so everything stays local.
 - **Quick Ask** from anywhere with ⌥⇧Space.
 - **Mac controls** when you ask: open apps, change settings, check why your Mac is slow. Anything that changes something asks first.
-- **Works with your apps:** Lectern, Tradewind, Wanderfund, Pocket Pals, Driftscape and Resonance.
+- **Works with your apps:** Lectern, Tradewind, Wanderfund, Pocket Pals, Driftscape and Resonance. Lectern 2.0 can pass a study chat on to Atlas, with the notes it used.
 - **Memory** of what you tell it to remember, plus personas.
 - **Dictation** into the message box at the cursor (⌘⇧D), with spoken punctuation. Hold the mic for a voice message.
 - **Organised chats:** folders with colours and icons, select several chats at once, sort and filter, and **Recently Deleted** with Undo.
